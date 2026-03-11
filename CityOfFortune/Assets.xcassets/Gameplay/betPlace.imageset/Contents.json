@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "betPlace.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
